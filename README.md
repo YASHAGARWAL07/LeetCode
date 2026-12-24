@@ -46,4 +46,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/YASHAGARWAL07/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/YASHAGARWAL07/LeetCode/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/YASHAGARWAL07/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
